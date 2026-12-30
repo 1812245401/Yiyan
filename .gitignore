@@ -1,0 +1,27 @@
+# Android / Gradle
+.gradle/
+/local.properties
+*.iml
+.idea/
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.ap_
+*.keystore
+*.jks
+
+# Native adaptation utilities
+__pycache__/
+*.pyc
+
+# Private signing material
+*.p12
+*.dpapi
+*.pem
+*.key
+*.pk8
+keystore.properties

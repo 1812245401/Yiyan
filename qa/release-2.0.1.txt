@@ -1,0 +1,31 @@
+2.0.1 | :app:lintRelease :app:testDebugUnitTest
+
+{'tests': 15, 'skipped': 0, 'failures': 0, 'errors': 0}
+
+InterfaceTest.projectAndFeedbackOpenOnlyTheStandaloneRepository
+InterfaceTest.aboutAndScanner
+InterfaceTest.offlinePrivacyAndNotices
+LibraryBackupTest.fullStudyAndWhiteFirstReviewSurviveOfflineTransfer
+LocalEngineTest.uiToRealEngineThenSwitchRuleAndMove
+LocalEngineTest.provenContinuationStopsWithLegalLineAndDecidesByRule
+MainScreenTest.filePickerImportAndExport
+MainScreenTest.latestLineAndBookmarkTravelWithTheirOwnStudyAndManualSave
+MainScreenTest.pasteSaveAndReview
+ReviewTest.pauseSwitchBranchRuleAndReload
+ReviewTest.completedReviewIsReadOnlyUntilAnActualChange
+ScreenshotTest.defensiveLabelsAndForbiddenCrossesNeverTurnIntoStones
+StudyTest.marksAndLabelEscapesRoundTripAcrossVariations
+StudyTest.releaseExamplesHaveTheRightTurnsAndAllThreeNinthMoves
+StudyTest.setupVariationsPassNotesAndMetadataRoundTrip
+
+Lint warnings
+6 Warning ClickableViewAccessibility
+4 Warning InflateParams
+2 Warning UnusedAttribute
+1 Warning ExifInterface
+1 Warning InconsistentLayout
+1 Warning VectorRaster
+1 Warning ChromeOsAbiSupport
+1 Warning InefficientWeight
+1 Warning Overdraw
+1 Warning RtlHardcoded
